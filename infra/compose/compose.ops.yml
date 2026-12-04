@@ -149,7 +149,7 @@ services:
   uptime-kuma:
     <<: *base
     # The rootless build: runs as the image's node user (uid 1000); data in SQLite in its volume.
-    image: louislam/uptime-kuma:2.5.6-slim-rootless@sha256:6eb4e96a7cbdb8a5d6779aa26dce2cb97dcea65b486856b9b2280f73a1d0adf4
+    image: louislam/uptime-kuma:2.5.13-slim-rootless@sha256:fcd08ebd043fbd3ab05a5d58d908d64fe72d05afab67aa0616aa7e623c4bd227
     cap_drop: [ALL]
     read_only: true
     tmpfs: ["/tmp:size=16m"]
